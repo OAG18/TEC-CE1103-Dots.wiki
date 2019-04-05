@@ -4,5 +4,5 @@
 * **Oscar Araya** - *Desarrollador* - [OscarAraya18](https://github.com/OscarAraya18)
 
 ### Responsable Técnico:
-* **Luis Diego Noguera Mena** - *Profesor del Curso* -
+* **Luis Diego Noguera Mena** - *Profesor del Curso*
 
